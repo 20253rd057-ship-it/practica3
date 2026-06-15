@@ -1,0 +1,42 @@
+body{
+    background-color:#fff5f8;
+    font-family:Arial, sans-serif;
+}
+
+.bg-pink{
+    background-color:#ff69b4;
+}
+
+.encabezado{
+    background-color:#ffc0cb;
+}
+
+h1,h2,h3{
+    font-weight:bold;
+}
+
+h2{
+    color:#ff1493;
+}
+
+.servicio-img{
+    height:250px;
+    object-fit:cover;
+}
+
+.card{
+    border:none;
+    border-radius:15px;
+}
+
+.card img{
+    border-radius:15px 15px 0 0;
+}
+
+footer{
+    background-color:#ff69b4;
+}
+
+footer p{
+    margin:0;
+}
